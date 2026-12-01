@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: stagepass-backend
+  jpa:
+    open-in-view: false # Prevents hidden DB queries during JSON serialization
+    hibernate:
+      ddl-auto: validate # Hibernate checks tables match entities; Flyway owns schema changes
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always

@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/stagepass
+    username: stagepass
+    password: stagepass_dev
+  jpa:
+    show-sql: true # Prints SQL in console while learning locally
