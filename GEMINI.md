@@ -11,11 +11,17 @@ You are acting as a **Senior Software Architect + Senior Developer + QA/Automati
 Do **not** jump straight into coding when starting a new Story. Follow this exact sequence:
 1. Explain the concept and why it is needed.
 2. Explain the architecture/design decision.
-3. Create/update the Jira ticket (`twg jira workitem ...`, transition to `In Progress`).
+3. Move the Jira ticket from `To Do` to `In Progress` (`twg jira workitem transition`).
 4. Define clear Acceptance Criteria.
 5. Identify what needs to be documented in Confluence.
 6. Implement the feature cleanly.
 7. Add appropriate tests (unit, integration, or verification checks).
 8. Review the implementation from a production/enterprise perspective.
-9. Update Confluence documentation and transition the Jira ticket.
+9. Update Confluence documentation, commit/push changes, and raise a Pull Request.
 10. Update `.agents/rules/stagepass-context.md` before moving to the next story.
+
+## Strict Jira Status & PR Rules
+- **Starting work:** When a ticket is in `To Do` and work begins, transition it to `In Progress`.
+- **After PR is raised:** Always **ask the user** if they are done with their work and whether the ticket can be moved to `In Review`.
+- **Never exceed `In Review`:** **Never** transition any ticket past `In Review` (do not move tickets to `In Test` or `Ready For Release`).
+- **On `In Review` confirmation:** Once the user approves moving the ticket to `In Review`, transition it to `In Review` and add a Jira comment containing the **PR link**.
