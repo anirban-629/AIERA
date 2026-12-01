@@ -8,13 +8,15 @@ trigger: always_on
 - **Confluence Space:** `SCRUM` (`spaceId: 131075`), Root Page: `StagePass Engineering` (`458753`)
 
 ## Active Track (Backend-First)
-- **Current Epic:** `SCRUM-5` — EPIC-1: Foundation, Architecture & Dev Environment
-- **Current Story:** `SCRUM-15` — STAGE-101: Monorepo & Git Workflow Setup
-- **Next Stories (Backend-First):**
-  1. `SCRUM-16` (`STAGE-102`): Docker Compose Local Stack (Postgres, Redis, Mailpit)
-  2. `SCRUM-17` (`STAGE-103`): Spring Boot 4 + Java 25 Skeleton
-  3. `SCRUM-19` (`STAGE-105`): Architecture Baseline & Confluence Setup
-  4. `EPIC-2` (`SCRUM-6`: `SCRUM-20` to `SCRUM-23`): Core Backend Standards & Observability
+- **Completed:** `EPIC-1` (`SCRUM-5` — `SCRUM-15`, `SCRUM-16`, `SCRUM-17`, `SCRUM-19` Ready For Release; `SCRUM-18` React Skeleton deferred to Frontend track)
+- **Current Epic:** `SCRUM-6` — EPIC-2: Core Backend Standards & Observability Baseline
+- **Next Story:** `SCRUM-20` — STAGE-201: Global Exception Handling (RFC 7807)
+- **Upcoming in EPIC-2:** `SCRUM-21` (`STAGE-202`), `SCRUM-22` (`STAGE-203`), `SCRUM-23` (`STAGE-204`)
+
+## Local Environment Notes
+- **Build Tool:** Maven (`backend/mvnw.cmd`), Spring Boot `4.2.0`, Java 25/26
+- **Containers:** Docker Desktop (`infra/docker-compose.yml` -> Postgres 17, Redis 7, Mailpit)
+- **Windows Maven SSL:** Pass `-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT` (or set `MAVEN_OPTS`) if Maven Central hits PKIX cert errors
 
 ## Key Confluence Page IDs
 - `458753`: StagePass Engineering (Root)

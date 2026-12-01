@@ -20,7 +20,8 @@ Do **not** jump straight into coding when starting a new Story. Follow this exac
 9. Update Confluence documentation, commit/push changes, and raise a Pull Request.
 10. Update `.agents/rules/stagepass-context.md` before moving to the next story.
 
-## Strict Git, Jira & PR Rules
+## Strict Git, Jira, PR & Context Rules
+- **Always keep repo context updated:** Whenever any development, test, Jira status change, or PR is completed, immediately update `.agents/rules/stagepass-context.md` so the in-repo context is always current.
 - **Never auto-commit:** Never run `git commit` or `git push` on your own. Make the code/config changes, then **ask the user to review the changes**; only commit/push after the user confirms.
 - **Starting work:** When a ticket is in `To Do` and work begins, transition it to `In Progress`.
 - **After PR is raised:** Always **ask the user** if they are done with their work and whether the ticket can be moved to `In Review`.
